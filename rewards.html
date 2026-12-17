@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewards · XCoin Mining</title>
+<meta name="description" content="Rewards you can get with your XCoins.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><span class="logo"></span><span>XCoin Mining<small>by Chauhan Developer</small></span></a><nav><a href="index.html">Home</a><a href="rewards.html" class=on>Rewards</a><a href="how-rewards.html">How rewards work</a></nav><a class="pill" href="rewards.html">Redeem XCoins</a></div></header>
+<main>
+<div id="login-view" class="wrap two">
+<div><h1>Turn your XCoins into rewards</h1><p class="muted">Sign in with your XCoin Mining account to see the rewards you can get.</p><ul><li>See every reward and what it costs</li><li>Check which conditions you already meet</li><li>Send a request and follow its status</li></ul></div>
+<div class="card"><h3>Sign in</h3><span class="muted">Use the same email and password as in the app.</span>
+<form id="login-form"><label for="email">Email</label><input id="email" type="email" required autocomplete="email"><label for="password">Password</label><input id="password" type="password" required autocomplete="current-password"><button class="btn" id="login-go" type="submit">Sign in</button></form></div></div>
+<div id="app-view" class="wrap" style="display:none">
+<div class="topbar"><div>Welcome back, <span id="who"></span><div class="bal"><i class="xc">×</i><span id="balance">-</span></div>Available XCoins<br><span class="chip">Level <span id="level">-</span></span><span class="chip" id="open-count"></span></div>
+<div class="goal"><button id="logout" type="button">Sign out</button><div id="goal"></div></div></div>
+<div id="closed-note" class="note" style="display:none;margin-top:14px">Rewards are not open yet. You can look around, but requests are closed for now.</div>
+<div class="tabs"><button class="tab on" id="tab-rewards" type="button">Rewards</button><button class="tab" id="tab-requests" type="button">My requests</button></div>
+
+<section id="view-rewards">
+<div class="filters" id="filters"></div>
+<div class="grid-cards" id="cards"></div>
+<p class="muted" id="no-cards" style="display:none">No rewards match. Try another filter.</p>
+</section>
+<section id="view-requests" style="display:none"><div id="history"></div></section>
+</div>
+<div id="msg"></div>
+</main>
+
+<div class="modal-back" id="modal"><div class="modal" id="modal-box"></div></div>
+
+<footer class="site"><div class="wrap"><div><a class="brand" href="index.html"><span class="logo"></span><span>XCoin Mining</span></a><p>XCoins are virtual points earned inside XCoin Mining. They have no promised cash value, and rewards are not guaranteed.</p></div><div><a href="rewards.html">Rewards</a><a href="how-rewards.html">How rewards work</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></div></div><div class="wrap" style="border-top:1px solid #dfe5f0"><span>© Chauhan Developer</span><span>chauhandeveloper1@gmail.com</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.js"></script>
+<script>window.XCOIN_SITE = { supabaseUrl: "https://mdysmpoxqiepxvwrbmfe.supabase.co", anonKey: "sb_publishable_z1_OlHOUVtMKmJvll_IIqg_mTqZyKf1" };</script>
+<script src="rewards.js"></script>
+</body>
+</html>

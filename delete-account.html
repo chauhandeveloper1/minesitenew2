@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account · XCoin Mining</title>
+<meta name="description" content="How to delete your account and data.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html"><span class="logo"></span><span>XCoin Mining<small>by Chauhan Developer</small></span></a><nav><a href="index.html">Home</a><a href="rewards.html">Rewards</a><a href="how-rewards.html">How rewards work</a></nav><a class="pill" href="rewards.html">Redeem XCoins</a></div></header>
+<main><div class="band"><div class="wrap head"><h1>Delete your account</h1>
+<p class="muted">XCoin Mining · Chauhan Developer</p></div></div><div class="card doc">
+
+<div class="card">
+<h2 style="margin-top:0">Option 1: in the app</h2>
+<p>Open the app, go to <b>Profile</b>, tap <b>Delete account</b> and confirm.</p>
+</div>
+
+<div class="card">
+<h2 style="margin-top:0">Option 2: on this page</h2>
+<p>Sign in with the email and password of your account, then confirm. This works even if you no longer have the app.</p>
+<form id="delete-form" autocomplete="off">
+<label for="email">Email</label>
+<input id="email" type="email" required autocomplete="email">
+<label for="password">Password</label>
+<input id="password" type="password" required autocomplete="current-password">
+<label for="confirm">Type DELETE to confirm</label>
+<input id="confirm" type="text" required placeholder="DELETE" autocomplete="off">
+<button class="btn danger" id="go" type="submit">Delete my account</button>
+</form>
+<div id="msg"></div>
+</div>
+
+<h2>What is deleted</h2>
+<ul>
+<li>Your XCoin profile, name and invite code.</li>
+<li>Your XCoins, level, streak, mining sessions, spins and offer history.</li>
+<li>Your invite links with other users, your phone link and your notification tokens.</li>
+</ul>
+<p>Your sign-in record (your email) may remain so that you can sign in to other apps from the same developer. It no longer has any XCoin data attached.</p>
+<p>If you have a reward request in progress, wait until it is finished or cancel it first. Reward and payout records may be kept as the law requires.</p>
+<p>Deletion happens immediately and cannot be undone. We may keep limited records where the law requires it.</p>
+
+<h2>Can't sign in?</h2>
+<p>Email <a href="mailto:chauhandeveloper1@gmail.com">chauhandeveloper1@gmail.com</a> from the email address of your account and write "Delete my account". We will delete it and reply once it is done.</p>
+
+</div></main>
+<footer class="site"><div class="wrap"><div><a class="brand" href="index.html"><span class="logo"></span><span>XCoin Mining</span></a><p>XCoins are virtual points earned inside XCoin Mining. They have no promised cash value, and rewards are not guaranteed.</p></div><div><a href="rewards.html">Rewards</a><a href="how-rewards.html">How rewards work</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></div></div><div class="wrap" style="border-top:1px solid #dfe5f0"><span>© Chauhan Developer</span><span>chauhandeveloper1@gmail.com</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.js"></script>
+<script>window.XCOIN_SITE = { supabaseUrl: "https://mdysmpoxqiepxvwrbmfe.supabase.co", anonKey: "sb_publishable_z1_OlHOUVtMKmJvll_IIqg_mTqZyKf1" };</script>
+<script src="delete.js"></script>
+</body>
+</html>
